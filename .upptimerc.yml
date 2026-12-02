@@ -6,9 +6,8 @@ repo: chatsynap-status
 sites:
   - name: App ChatSynap
     url: https://www.medsynap.com.br/
-  # Entra depois do merge da função health (renevasc/medsynap-assistant#103):
-  # - name: Servidor e banco
-  #   url: https://xnhdpdzxcscebzdculjw.supabase.co/functions/v1/health
+  - name: Servidor e banco
+    url: https://xnhdpdzxcscebzdculjw.supabase.co/functions/v1/health
 
 status-website:
   baseUrl: /chatsynap-status
