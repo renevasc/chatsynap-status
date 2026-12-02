@@ -1,0 +1,20 @@
+[
+  {
+    "name": "App ChatSynap",
+    "url": "https://www.medsynap.com.br/",
+    "icon": "https://icons.duckduckgo.com/ip3/www.medsynap.com.br.ico",
+    "slug": "app-chat-synap",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 344,
+    "timeDay": 344,
+    "timeWeek": 344,
+    "timeMonth": 344,
+    "timeYear": 344,
+    "dailyMinutesDown": {}
+  }
+]
